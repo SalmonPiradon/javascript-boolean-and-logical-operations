@@ -3,6 +3,10 @@ let hasCriminalBlacklist;
 
 let isAllow;
 
-// Start coding here
+isOver18 = true;
+hasCriminalBlacklist = false;
 
+let James = isOver18 && !hasCriminalBlacklist;
+
+isAllow = James;
 console.log(isAllow);
